@@ -784,7 +784,7 @@
       }
     }
   ],
-  "measuredAt": "2026-11-16T15:45:13.646Z",
+  "measuredAt": "2026-11-30T19:11:26.845Z",
   "serverName": "memory-server",
   "serverVersion": "0.6.3",
   "launchCommand": "npx -y @modelcontextprotocol/server-memory@2026.7.4",
